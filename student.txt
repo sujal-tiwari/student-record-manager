@@ -1,0 +1,6 @@
+Rahul,85
+Priya,92
+Amit,38
+Neha,76
+Karan,64
+Sujal,89
